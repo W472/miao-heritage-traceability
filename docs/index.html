@@ -77,7 +77,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <header class="hero"><div class="wrap">
   <div class="tagline">Research Project · Team of 5</div>
   <h1>苗族文化遗产区块链溯源电商平台</h1>
-  <p class="lead">大学生科研项目 · 团队 5 人。链上存证、链下展示、AI 鉴别、电商闭环四层平台。我不写 Java 代码：负责需求与接口清单核对、按 Swagger 契约联调、演示包与答辩交付；Java 后端由团队同学实现。</p>
+  <p class="lead">大学生科研项目 · 团队 5 人。链上存证、链下展示、AI 鉴别、电商闭环四层平台。我负责需求与接口清单核对、按 Swagger 契约联调、演示包与答辩交付；Java 后端由团队同学主导，我借这份代码同步学 Java。</p>
   <div class="chips"><span class="chip">Spring Boot 3.5</span><span class="chip">Fabric Gateway</span><span class="chip">MySQL / H2</span><span class="chip">Qwen3-VL</span><span class="chip">Docker</span><span class="chip">Swagger</span></div>
   <div class="btns">
     <a class="btn primary" href="#demo">查看演示</a>
@@ -88,7 +88,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="wrap"><div class="stats"><div class="stat"><b>133</b><span>个后端类（团队）</span></div><div class="stat"><b>8</b><span>件上链资产</span></div><div class="stat"><b>32</b><span>条流转存证</span></div><div class="stat"><b>0.2s</b><span>离线鉴别耗时</span></div></div></div>
 <main class="wrap">
   <section><h2>解决什么问题<em>Problem</em></h2><p class="sub">苗族银饰、苗绣等手工艺品在流通过程中真伪难辨、来源不清：买家无法验证，匠人无法证明。项目要同时解决「证明来源」与「识别真伪」两件事。</p></section>
-  <section><h2>怎么做的<em>Approach</em></h2><ol class="ol"><li><b>四层架构</b><p>链上存证、链下展示、AI 鉴别、电商闭环。链上只存哈希与流转回执，链下存完整档案，用 SHA-256 交易哈希做两侧核对。</p></li><li><b>我的分工</b><p>不写 Java 代码：核对接口清单与契约、按 Swagger 逐条联调并维护问题清单、整理演示环境与答辩说明。</p></li><li><b>AI 鉴别</b><p>离线以像素统计（高光过曝率、饱和度分布）叠加五维工艺特征给出可解释分项与雷达评分，0.2 秒返回；在线调用 Qwen3-VL，15 秒超时或断网自动降级到本地引擎。</p></li><li><b>演示包</b><p>dev / test / portable 三套 profile，便携模式用 H2 内存库与有状态 Mock 账本，免装 MySQL 与 Docker；把团队打好的单体 jar 与操作说明打包成一键演示包。</p></li></ol></section>
+  <section><h2>怎么做的<em>Approach</em></h2><ol class="ol"><li><b>四层架构</b><p>链上存证、链下展示、AI 鉴别、电商闭环。链上只存哈希与流转回执，链下存完整档案，用 SHA-256 交易哈希做两侧核对。</p></li><li><b>我的分工</b><p>Java 正在学习中（基础语法、集合、Spring Boot 分层，能读改接口层代码）：核对接口清单与契约、按 Swagger 逐条联调并维护问题清单、整理演示环境与答辩说明。</p></li><li><b>AI 鉴别</b><p>离线以像素统计（高光过曝率、饱和度分布）叠加五维工艺特征给出可解释分项与雷达评分，0.2 秒返回；在线调用 Qwen3-VL，15 秒超时或断网自动降级到本地引擎。</p></li><li><b>演示包</b><p>dev / test / portable 三套 profile，便携模式用 H2 内存库与有状态 Mock 账本，免装 MySQL 与 Docker；把团队打好的单体 jar 与操作说明打包成一键演示包。</p></li></ol></section>
   
   <section id="demo"><h2>演示<em>Demo</em></h2><div class="shots"><figure><img src="img/01.jpg" alt="AI 鉴别演示"><figcaption>真品 · 雷山蝴蝶妈妈苗族银项圈</figcaption></figure><figure><img src="img/02.jpg" alt="AI 鉴别演示"><figcaption>真品 · 丹寨古法蓝靛蜡染百鸟衣</figcaption></figure><figure><img src="img/03.jpg" alt="AI 鉴别演示"><figcaption>真品 · 台江施洞十字绣史诗挂画</figcaption></figure><figure><img src="img/04.jpg" alt="AI 鉴别演示"><figcaption>真品 · 剑河非遗金属锡绣荷包</figcaption></figure><figure><img src="img/05.jpg" alt="AI 鉴别演示"><figcaption>存疑 · 现代机械电镀仿苗银项圈</figcaption></figure><figure><img src="img/06.jpg" alt="AI 鉴别演示"><figcaption>存疑 · 现代数码印花仿蜡染围巾</figcaption></figure><figure><img src="img/07.jpg" alt="AI 鉴别演示"><figcaption>真品 · 凯里龙纹錾花银手镯</figcaption></figure><figure><img src="img/08.jpg" alt="AI 鉴别演示"><figcaption>真品 · 雷山凤凰造型银发簪</figcaption></figure></div><div class="note">图集为答辩演示环境的真实鉴别结果：5 件真品给出可解释分项与雷达评分，2 件现代仿品在前置环节被标为存疑。团队源码未公开，仓库内为项目说明、演示素材与交付文档。</div></section>
   <section><h2>本地运行<em>Run</em></h2><pre># 项目为团队科研项目，源码未公开
