@@ -4,7 +4,7 @@
 
 ## 我的分工
 
-我不写 Java 代码。负责需求与接口清单核对、按 Swagger 契约联调、演示环境整理与答辩交付；Java 后端（Spring Boot 3.5 / JPA / Security）由团队同学实现。
+Java 正在学习中（基础语法、集合、Spring Boot 分层，能读改接口层代码）。负责需求与接口清单核对、按 Swagger 契约联调、演示环境整理与答辩交付；Java 后端（Spring Boot 3.5 / JPA / Security）由团队同学主导。
 
 ## 平台要点
 
